@@ -1,8 +1,4 @@
-# CCPorted is down!
-
-Check back august 2025.
-
-<!-- # CCPorted - Unblocked games for all!!
+# CCPorted - Unblocked games for all!!
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T81D9XVW)
 
@@ -188,4 +184,4 @@ Visit `http://localhost:3000` in your browser.
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request. -->
+Contributions are welcome! Please feel free to submit a Pull Request.
